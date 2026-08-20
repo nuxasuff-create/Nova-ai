@@ -1,0 +1,5 @@
+{
+  "name": "Nexara AI",
+  "description": "A modern AI chatbot mobile app UI with dark theme, glassmorphism, and smooth animations.",
+  "requestFramePermissions": ["microphone"]
+}

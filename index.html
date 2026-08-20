@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="apple-touch-icon" href="/logo.svg" />
+    <link rel="shortcut icon" href="/logo.svg" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="canonical" href="https://nexara-ai.com/" />
+    <meta name="theme-color" content="#6366f1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Nexara AI - The best free AI chatbot and smart AI assistant. Chat with AI online, write code, generate content, and solve problems instantly." />
+    <meta name="keywords" content="AI chatbot, best AI chatbot, free AI chatbot, AI assistant, online AI chat, chat with AI, AI bot, smart AI assistant, AI chat app, AI web app, AI conversation tool, Nexara AI" />
+    <meta name="author" content="Nexara AI" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Nexara AI - The Best Free AI Chatbot & Smart Assistant" />
+    <meta property="og:site_name" content="Nexara AI" />
+    <meta property="og:description" content="Nexara AI is a smart AI assistant that helps you write code, draft emails, brainstorm ideas, and summarize articles. Chat with AI for free today." />
+    <meta property="og:image" content="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nexara-ai.com/" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nexara AI - Smart AI Assistant" />
+    <meta name="twitter:description" content="Nexara AI is your free online AI bot. Chat with AI to speed up your workflow." />
+    <meta name="twitter:image" content="/apple-touch-icon.png" />
+    
+    <title>Nexara AI | The Best Free AI Chatbot</title>
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://nexara-ai.com/#website",
+          "url": "https://nexara-ai.com/",
+          "name": "Nexara AI",
+          "description": "The best free AI chatbot and smart AI assistant.",
+          "inLanguage": "en-US",
+          "publisher": {
+            "@id": "https://nexara-ai.com/#organization"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://nexara-ai.com/#organization",
+          "name": "Nexara AI",
+          "url": "https://nexara-ai.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://nexara-ai.com/logo.svg",
+            "width": 512,
+            "height": 512
+          },
+          "sameAs": []
+        }
+      ]
+    }
+    </script>
+    
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8481472007187363" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').then(registration => {
+            console.log('SW registered: ', registration);
+          }).catch(registrationError => {
+            console.log('SW registration failed: ', registrationError);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
